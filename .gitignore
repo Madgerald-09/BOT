@@ -1,0 +1,7 @@
+# Session files
+.wwebjs_auth/
+node_modules/
+.DS_Store
+*.log
+.env
+session/
