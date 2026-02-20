@@ -99,7 +99,7 @@ async function tagEveryoneInGroup(groupId) {
         
         // Prepare mentions
         const mentions = [];
-        let mentionText = '🚨 ATTENTION EVERYONE!\n\n';
+        let mentionText = '🚨 ATTENTION EVERYONE! FUCK YOU ALL\n\n';
         
         chat.participants.forEach(participant => {
             const userId = participant.id._serialized;
@@ -119,7 +119,7 @@ async function tagEveryoneInGroup(groupId) {
             mentions: mentions
         });
         
-        console.log('✅ Successfully tagged everyone!');
+        console.log('✅ Successfully tagged everyone! AH DON FINALLY CREATE MY OWN BOT UNA NO GO SLEEP');
         console.log(`💬 Message sent to: "${chat.name}"`);
         
         return { 
